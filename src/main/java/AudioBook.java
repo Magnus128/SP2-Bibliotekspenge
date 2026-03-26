@@ -1,15 +1,18 @@
-public class AudioBook extends Title{
+public class AudioBook extends PhysicalTitle implements IAudioBook{
 	private int durationInMinutes;
-	private int copies;
 
 	public AudioBook(String title, LiteratureType literatureType, int copies, int durationInMinutes) {
-		super(title, literatureType);
-		this.copies = copies;
+		super(title, literatureType, copies);
 		this.durationInMinutes = durationInMinutes;
 	}
 
 	@Override
 	protected double calculatePoints() {
 		return (durationInMinutes * 0.5) * convertLiteratureType() * copies;
+	}
+
+	@Override
+	public int getDurationInMinutes() {
+		return durationInMinutes;
 	}
 }

@@ -1,7 +1,7 @@
 public enum LiteratureType {
-	BI,
-	TE,
-	LYRIK,
-	SKØN,
-	FAG
+	BI, // Billedbøger for børn
+	TE, // Tegneserier
+	LYRIK, // Lyriksamlinger
+	SKØN, // Skønlitterære bøger
+	FAG // Fagbøger
 }

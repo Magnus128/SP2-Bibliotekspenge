@@ -12,7 +12,7 @@ public abstract class Title {
 		return calculatePoints() * RATE;
 	}
 
-	 protected abstract double calculatePoints();
+	protected abstract double calculatePoints();
 
 	protected double convertLiteratureType() {
 		switch(literatureType) {
